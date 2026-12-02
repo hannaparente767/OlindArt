@@ -1,0 +1,29 @@
+/* OlindArt — Guia virtual (chatbot). Arquivo NOVO: usa as cores e variáveis de style.css */
+
+/* Botão no menu */
+#menu a.chat-link{--c:var(--coral);display:inline-flex;align-items:center;gap:.45rem;background:var(--cobalto-esc);color:#fff;font-weight:700}
+#menu a.chat-link:hover{background:var(--queimado);color:#fff}
+#menu a.chat-link::after{display:none}
+#menu a.chat-link::before{content:"";flex:none;width:1.05em;height:1.05em;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23fff' stroke-width='2' stroke-linejoin='round'%3E%3Cpath d='M4 5h16v11H9l-5 4z'/%3E%3C/svg%3E") center/contain no-repeat}
+
+/* Botões do topo da página, lado a lado */
+.meta__cta{display:flex;flex-wrap:wrap;gap:.6rem}
+
+/* Botão flutuante */
+.oa-fab{position:fixed;right:max(1rem,env(safe-area-inset-right));bottom:max(1rem,env(safe-area-inset-bottom));z-index:60;width:64px;height:64px;padding:0;display:grid;place-items:center;border:3px solid var(--sol);border-radius:50%;background:var(--cobalto-esc);cursor:pointer;box-shadow:0 8px 22px -6px rgba(18,48,107,.55);transition:transform .3s var(--ease),box-shadow .3s}
+.oa-fab:hover{transform:scale(1.06);box-shadow:0 12px 26px -8px rgba(18,48,107,.7)}
+.oa-hint{position:fixed;right:5.6rem;bottom:1.9rem;z-index:60;padding:.55rem .95rem;border:2px solid var(--sol);border-radius:999px;background:var(--creme);color:var(--cobalto-esc);font:500 .88rem/1.2 var(--sans);box-shadow:0 8px 20px -10px rgba(18,48,107,.55);pointer-events:none}
+
+/* Painel do chat */
+.oa-chat{position:fixed;right:1rem;bottom:6rem;z-index:61;width:min(400px,calc(100vw - 2rem));height:min(640px,calc(100dvh - 7.5rem));overflow:hidden;border:2px solid var(--cobalto-esc);border-radius:20px;background:var(--creme);box-shadow:0 22px 52px -14px rgba(18,48,107,.48)}
+.oa-chat iframe{display:block;width:100%;height:100%;border:0}
+.oa-chat__msg{height:100%;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:.8rem;padding:2rem;text-align:center;color:var(--cobalto-esc)}
+.oa-chat__msg strong{font:500 1.35rem/1.2 var(--serif)}
+.oa-chat__msg p{max-width:22rem;color:var(--carvao)}
+
+@media(max-width:520px){
+  .oa-chat{inset:0;width:100%;height:100dvh;border:0;border-radius:0}
+  .oa-fab.open{display:none}
+  .oa-hint{right:5.2rem}
+}
+@media(prefers-reduced-motion:reduce){.oa-fab{transition:none}}

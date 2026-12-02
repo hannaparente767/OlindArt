@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>OlindArt — Museus e espaços culturais de Olinda</title>
+<meta name="description" content="Descubra museus, arte e espaços culturais que guardam a memória de Olinda, Pernambuco.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400;1,9..144,500&family=DM+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+<meta name="theme-color" content="#12306B">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous">
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/chatbot.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+
+<header class="top navbar navbar-expand-lg" id="topo">
+  <div class="container-xl d-flex align-items-center justify-content-between">
+    <a class="brand navbar-brand m-0 p-0" href="#home" aria-label="OlindArt, início">Olind<em>Art</em></a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menu"><span></span><span></span></button>
+    <nav id="menu" class="nav align-items-center" aria-label="Principal">
+      <a class="nav-link" href="#home">Home</a><a class="nav-link" href="#espacos">Espaços Culturais</a><a class="nav-link" href="#sobre">Sobre</a><a class="nav-link" href="#contato">Contato</a><a href="#guia-virtual" class="nav-link chat-link btn btn-sm" data-open-chat>Guia virtual</a>
+    </nav>
+  </div>
+</header>
+
+<main id="conteudo">
+<section class="hero" id="home">
+  <div class="container-xl">
+    <div class="row align-items-end g-4 g-lg-5">
+      <div class="col-12 col-lg-7">
+        <p class="eyebrow hero__eyebrow">OlindArt · Patrimônio &amp; Cultura de Olinda</p>
+        <h1 class="hero__title"><span class="l1">Olinda guarda</span> <span class="l2"><em>histórias.</em></span> <span class="l3">Venha descobri-las.</span></h1>
+        <span class="rule rule--a" aria-hidden="true"></span><span class="rule rule--b" aria-hidden="true"></span>
+        <dl class="meta row row-cols-1 row-cols-sm-3 g-3 mb-0">
+          <div class="col"><dt>Patrimônio</dt><dd>Centro Histórico de Olinda, <em>Patrimônio Mundial da UNESCO desde 1982</em></dd></div>
+          <div class="col"><dt>Percurso</dt><dd>Quatro museus <em>para percorrer a pé</em></dd></div>
+          <div class="col"><dt>Convite</dt><dd>Museus, arte e igrejas que preservam <em>a memória e a identidade da cidade.</em></dd></div>
+          <div class="col-12 meta__cta d-flex flex-wrap gap-2"><a class="btn" href="#espacos">Percorrer a galeria <span aria-hidden="true">→</span></a><a class="btn btn--ghost" href="#guia-virtual" data-open-chat>Converse com o guia virtual <span aria-hidden="true">→</span></a></div>
+        </dl>
+      </div>
+      <div class="col-12 col-lg-5 d-flex justify-content-center justify-content-lg-end">
+        <figure class="hero__img reveal m-0"><div class="img" data-src="hero" data-alt="Casario colorido e igrejas do Centro Histórico de Olinda" data-label="Foto de Olinda"></div></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="gallery" id="espacos" aria-labelledby="gal-t">
+  <div class="container-xl gallery__head d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+    <div>
+      <p class="eyebrow">Galeria · Espaços Culturais</p>
+      <h2 id="gal-t" class="mb-0">Uma exposição <em>a céu aberto</em></h2>
+    </div>
+    <div class="gallery__side">
+      <p class="mb-0">Arraste para os lados, use os botões ou as setas do teclado. Clique em um espaço para ver os detalhes.</p>
+    </div>
+  </div>
+  <div class="gallery__viewport" id="track" data-mode="flat" tabindex="0" role="region" aria-roledescription="galeria horizontal" aria-label="Galeria horizontal de espaços culturais. Setas esquerda e direita passam de um espaço ao outro; Tab percorre os espaços.">
+    <div class="backword" id="back" aria-hidden="true">Olinda</div>
+    <div class="scene" id="scene"><div class="world" id="world" role="list" aria-label="Espaços culturais"></div></div>
+    <div class="cursor" id="cursor" aria-hidden="true">Arraste</div>
+  </div>
+  <div class="container-xl gallery__bar d-flex align-items-center flex-wrap gap-3 pt-3">
+    <p class="caption mb-0" id="cap" aria-hidden="true"></p>
+    <span class="hint" id="hint" aria-hidden="true">↔ arraste</span>
+    <div class="ctrl d-flex gap-2" role="group" aria-label="Controles da galeria">
+      <button class="btn" id="prev" type="button" aria-label="Espaço anterior">←</button>
+      <button class="btn" id="next" type="button" aria-label="Próximo espaço">→</button>
+    </div>
+  </div>
+  <p class="sr-only" id="live" role="status" aria-live="polite"></p>
+</section>
+
+<section class="about" id="sobre">
+  <div class="container-xl position-relative">
+    <div class="row align-items-center g-4 g-lg-5">
+      <div class="col-12 col-md-5 d-flex justify-content-center justify-content-md-start">
+        <div class="about__img reveal"><div class="img" data-src="sobre" data-alt="Ladeira de pedra do Centro Histórico de Olinda" data-label="Foto de Olinda"></div></div>
+      </div>
+      <div class="col-12 col-md-7 about__txt reveal">
+        <p class="eyebrow">Sobre</p>
+        <h2>Aproximar as pessoas <em>do que a cidade lembra</em></h2>
+        <p>O OlindArt nasceu de uma ideia simples: museus e igrejas históricas são mais bem compreendidos quando visitados. Aqui, cada espaço é apresentado como uma obra numa parede — para despertar curiosidade e convidar a ir até lá.</p>
+        <p class="mb-0">Moradores, estudantes e turistas encontram um ponto de partida para descobrir a história, a arte e a memória de Olinda. As informações práticas devem sempre ser confirmadas nos canais oficiais de cada espaço.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="contact" id="contato">
+  <div class="container-xl">
+    <div class="row align-items-start g-4 g-lg-5">
+      <div class="col-12 col-lg-5 contact__intro reveal">
+        <p class="eyebrow">Contato</p>
+        <h2>Escreva <em>para nós</em></h2>
+        <p class="mb-0">Sugestões de espaços, correções e parcerias são bem-vindas.</p>
+      </div>
+      <div class="col-12 col-lg-7">
+        <form id="form" class="row g-3 reveal" novalidate>
+          <p class="req-note col-12 mb-0"><span aria-hidden="true">*</span> Campos obrigatórios</p>
+          <div class="field col-12 col-sm-6"><label class="form-label" for="nome">Nome <span aria-hidden="true">*</span></label><input class="form-control" id="nome" name="nome" type="text" autocomplete="name" required minlength="2" aria-describedby="e-nome"><p class="err" id="e-nome" role="alert"></p></div>
+          <div class="field col-12 col-sm-6"><label class="form-label" for="email">E-mail <span aria-hidden="true">*</span></label><input class="form-control" id="email" name="email" type="email" autocomplete="email" required aria-describedby="e-email"><p class="err" id="e-email" role="alert"></p></div>
+          <div class="field col-12"><label class="form-label" for="assunto">Assunto <span aria-hidden="true">*</span></label><input class="form-control" id="assunto" name="assunto" type="text" required minlength="3" aria-describedby="e-assunto"><p class="err" id="e-assunto" role="alert"></p></div>
+          <div class="field col-12"><label class="form-label" for="msg">Mensagem <span aria-hidden="true">*</span></label><textarea class="form-control" id="msg" name="msg" rows="4" required minlength="10" aria-describedby="e-msg"></textarea><p class="err" id="e-msg" role="alert"></p></div>
+          <div class="col-12"><button class="btn" type="submit">Enviar mensagem <span aria-hidden="true">→</span></button></div>
+          <p class="status col-12 mb-0" id="status" role="status"></p>
+        </form>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="foot">
+  <div class="container-xl">
+    <div class="row g-4 align-items-start">
+      <div class="col-12 col-md-7"><a class="brand brand--lg" href="#home">Olind<em>Art</em></a><p>Plataforma educativa que convida a conhecer museus, arte e patrimônio histórico de Olinda, Pernambuco.</p></div>
+      <nav class="col-12 col-md-5 nav flex-column align-items-start" aria-label="Rodapé"><a class="nav-link px-0" href="#home">Home</a><a class="nav-link px-0" href="#espacos">Espaços Culturais</a><a class="nav-link px-0" href="#sobre">Sobre</a><a class="nav-link px-0" href="#contato">Contato</a></nav>
+      <div class="col-12"><p class="foot__end mb-0">Pela valorização da cultura e da memória de Olinda. <span>© <span id="year"></span> OlindArt</span></p></div>
+    </div>
+  </div>
+</footer>
+
+<dialog id="dlg" aria-labelledby="d-title">
+  <div class="veil" id="veil"></div>
+  <div class="stage" id="stage">
+    <article class="sheet card border-0" id="sheet">
+      <button class="close" id="close" type="button" aria-label="Fechar detalhes">×</button>
+
+      <!-- Visualização 1: apresentação compacta -->
+      <section class="view view--intro on" id="v-intro" aria-labelledby="d-title">
+        <div class="row g-0 align-items-stretch">
+          <div class="col-12 col-md-4 sheet__media d-flex flex-column justify-content-center">
+            <div class="sheet__img" id="d-img"></div>
+          </div>
+          <div class="col-12 col-md-8 sheet__body" id="d-body">
+            <div class="d-flex flex-wrap align-items-center gap-2">
+              <p class="eyebrow mb-0" id="d-type"></p>
+              <span class="badge oa-badge" id="d-loc"></span>
+            </div>
+            <h2 id="d-title" class="mb-0" tabindex="-1"></h2>
+            <p id="d-desc" class="lead mb-0"></p>
+            <p id="d-hist" class="sheet__hist mb-0"></p>
+            <dl class="facts row row-cols-1 row-cols-sm-2 g-2 mb-0" id="d-facts"></dl>
+            <div class="sheet__sources" id="d-sources"></div>
+            <div class="actions d-flex flex-wrap gap-2">
+              <button class="btn" id="d-works" type="button">Obras <span aria-hidden="true">→</span></button>
+              <a class="btn btn--ghost" id="d-map" target="_blank" rel="noopener">Ver no mapa ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Visualização 2: galeria de obras (mesmo diálogo, sem fechar) -->
+      <section class="view view--works" id="v-works" aria-labelledby="w-title">
+        <header class="works__head d-flex align-items-center gap-3 flex-wrap">
+          <button class="btn btn--ghost" id="w-back" type="button"><span aria-hidden="true">←</span> Apresentação</button>
+          <div>
+            <p class="eyebrow mb-1">Acervo apresentado pelo museu</p>
+            <h2 id="w-title" class="mb-0" tabindex="-1"></h2>
+          </div>
+        </header>
+        <ul class="works row row-cols-1 row-cols-sm-2 row-cols-lg-3 g-3 list-unstyled mb-0" id="w-grid"></ul>
+        <p class="note mb-0" id="w-note"></p>
+      </section>
+    </article>
+  </div>
+
+  <!-- Ampliação de uma obra -->
+  <div class="lb" id="lb" role="group" aria-roledescription="visualizador de imagem" aria-label="Obra ampliada">
+    <button class="lb__x" id="lb-x" type="button" aria-label="Fechar imagem ampliada">×</button>
+    <button class="lb__nav lb__nav--p" id="lb-p" type="button" aria-label="Obra anterior">←</button>
+    <button class="lb__nav lb__nav--n" id="lb-n" type="button" aria-label="Próxima obra">→</button>
+    <figure class="lb__fig"><img id="lb-img" alt=""><figcaption id="lb-cap"></figcaption></figure>
+  </div>
+</dialog>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+<script src="js/data.js"></script>
+<script src="js/script.js"></script>
+<!-- Guia virtual: troque o endereço abaixo pelo do servidor do chatbot quando o site for publicado -->
+<script src="js/chatbot.js" data-chatbot-url="http://127.0.0.1:8000"></script>
+</body>
+</html>

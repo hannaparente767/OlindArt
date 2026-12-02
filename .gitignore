@@ -1,0 +1,15 @@
+# Segredos: nunca enviar para o Git
+backend/chatbot/.env
+.env
+
+# Ambiente virtual e arquivos temporários do Python
+.venv/
+__pycache__/
+*.pyc
+
+# Banco de dados gerado pelo script (pode ser recriado)
+backend/chatbot/data/olinda.db
+
+# Arquivos do sistema
+Thumbs.db
+.DS_Store

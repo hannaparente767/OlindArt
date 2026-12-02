@@ -1,0 +1,11 @@
+Coloque aqui as fotografias dos espaços (JPG). Enquanto não houver arquivo, o site mostra um espaço reservado
+identificado como "imagem ilustrativa" (nunca uma foto de outro local).
+
+Nomes esperados:
+  <id>.jpg      capa (aparece na galeria e na ficha)
+  <id>-2.jpg    segunda foto (opcional, aparece como miniatura na ficha)
+  <id>-3.jpg    terceira foto (opcional)
+
+ids: mosteiro-sao-bento, convento-sao-francisco, se-de-olinda, mac-pe, mamulengo, mercado-ribeira
+Recomendado: 1600 px no lado maior, até ~300 KB cada.
+Informe o crédito no campo "credit" do espaço em js/script.js (aparece como "Fotografia: ...").

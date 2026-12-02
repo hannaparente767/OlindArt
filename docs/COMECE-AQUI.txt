@@ -1,0 +1,29 @@
+PROJETO OLINDART — Site + Chatbot (Guia Virtual)
+
+Pastas principais:
+  frontend/site/      Interface principal do site OlindArt (HTML, CSS, JS, imagens)
+  frontend/chatbot/   Interface visual do widget do chatbot (HTML, CSS, JS)
+  backend/chatbot/    API FastAPI em Python, banco SQLite, IA (Gemini) e testes
+  docs/               Documentação de apoio e página de teste do widget
+
+PASSO A PASSO (Windows, no terminal do VS Code)
+1. Entre no backend do chatbot:
+     cd backend\chatbot
+2. Crie e ative o ambiente (só na primeira vez o "python -m venv"):
+     python -m venv .venv
+     .venv\Scripts\Activate.ps1
+     pip install -r requirements.txt
+3. Crie o arquivo .env (copie o .env.example para .env) e coloque sua chave:
+     GEMINI_API_KEY=sua-chave
+   Chave grátis em https://aistudio.google.com/apikey
+   (sem chave o chat funciona usando o motor de regras local)
+4. Ligue o servidor do backend:
+     uvicorn app.main:app --reload
+5. Em outro terminal, sirva o site (ou use o Live Server do VS Code na pasta frontend/site/):
+     cd frontend\site
+     python -m http.server 5500
+   Acesse http://127.0.0.1:5500/ no navegador e clique em "Guia virtual".
+
+AO PUBLICAR O SITE
+  Em frontend/site/index.html, na última tag <script>, troque data-chatbot-url
+  (hoje http://127.0.0.1:8000) pelo endereço público do backend.

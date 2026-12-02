@@ -1,0 +1,9 @@
+{
+  "mosteiro-sao-bento": ["Mosteiro de São Bento", "Basílica de São Bento", "São Bento", "mosteiro"],
+  "convento-sao-francisco": ["Convento de São Francisco", "São Francisco", "convento"],
+  "catedral-da-se": ["Catedral da Sé", "Igreja da Sé", "Sé de Olinda", "catedral"],
+  "mac-pe": ["MAC-PE", "MAC", "Museu de Arte Contemporânea", "arte contemporânea"],
+  "museu-do-mamulengo": ["Museu do Mamulengo", "Espaço Tiridá", "Tiridá", "mamulengo"],
+  "museu-regional-de-olinda": ["Museu Regional de Olinda", "museu regional"],
+  "museu-de-arte-sacra": ["Museu de Arte Sacra", "arte sacra", "MASPE"]
+}

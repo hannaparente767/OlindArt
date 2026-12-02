@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Olinda Cultural</title>
+
+  <!-- Fontes do Google Fonts: Fraunces (títulos) e DM Sans (texto) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Fraunces:ital,opsz,wght@0,9..144,600;1,9..144,500&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="css/chat.css">
+</head>
+<body>
+
+  <main class="oc-window" aria-label="Chat Olinda Cultural">
+
+    <!-- Faixa de 5 cores, igual à do topo do site -->
+    <div class="oc-topbar" aria-hidden="true"></div>
+
+    <header class="oc-header">
+      <!-- Avatar: três casinhas coloridas -->
+      <div class="oc-avatar" aria-hidden="true">
+        <svg viewBox="0 0 48 40" width="34" height="28">
+          <path d="M2 38V20l8-8 8 8v18z" fill="#e0605f"/>
+          <path d="M16 38V16l8-9 8 9v22z" fill="#e9c85d"/>
+          <path d="M30 38V22l8-8 8 8v16z" fill="#3fafa3"/>
+        </svg>
+      </div>
+      <div class="oc-heading">
+        <h1 class="oc-title">Olinda <em>Cultural</em></h1>
+        <p class="oc-subtitle">Seu guia de museus, igrejas e histórias</p>
+      </div>
+      <button class="oc-close" id="close-btn" type="button" aria-label="Fechar chat">×</button>
+    </header>
+
+    <!-- Área das mensagens -->
+    <section class="oc-messages" id="messages" aria-live="polite">
+      <div class="oc-msg oc-msg--bot">Olá! Eu sou o guia virtual de Olinda. Posso falar sobre a história, os museus e as igrejas da cidade, e montar um roteiro para o seu passeio. O que você gostaria de saber?</div>
+    </section>
+
+    <!-- Sugestões de perguntas -->
+    <div class="oc-suggestions" id="suggestions">
+      <button type="button" class="oc-chip">O que está aberto hoje?</button>
+      <button type="button" class="oc-chip">Roteiro de 2 horas</button>
+      <button type="button" class="oc-chip">Museus de arte</button>
+      <button type="button" class="oc-chip">História de Olinda</button>
+    </div>
+
+    <!-- Campo de digitação -->
+    <form class="oc-form" id="chat-form">
+      <input
+        class="oc-input"
+        id="chat-input"
+        type="text"
+        placeholder="Pergunte sobre Olinda..."
+        autocomplete="off"
+        maxlength="500"
+        aria-label="Digite sua pergunta"
+      >
+      <button class="oc-send" type="submit">Enviar <span aria-hidden="true">→</span></button>
+    </form>
+
+    <p class="oc-note">
+      Informações práticas, como horários, podem mudar. Confirme nos canais oficiais de cada espaço.
+    </p>
+  </main>
+
+  <script src="js/chat.js"></script>
+</body>
+</html>

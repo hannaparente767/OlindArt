@@ -1,0 +1,352 @@
+{
+  "versao": 2,
+  "locais": [
+    {
+      "slug": "mosteiro-sao-bento",
+      "nome": "Mosteiro de São Bento de Olinda (Basílica Abacial)",
+      "categoria": "mosteiro",
+      "resumo": "Importante conjunto religioso, histórico e arquitetônico de Olinda, com basílica barroca restaurada e reaberta em 30/06/2026.",
+      "historia": "Fundado em 1586, teve a igreja barroca concluída em 1599. Foi incendiado durante a invasão holandesa de 1631 e reconstruído em 1640. Em 1998, o Papa João Paulo II elevou a igreja à condição de Basílica Menor. Na época colonial, foi centro de liturgia, educação e organização social da capitania de Pernambuco, e possuía terras e engenhos.",
+      "periodo_construcao": "Fundado em 1586; igreja concluída em 1599",
+      "importancia": "Faz parte de um dos mais importantes conjuntos barrocos do Brasil. Os cultos com canto gregoriano atraem fiéis e turistas.",
+      "arquitetura": "Barroco, com talhas douradas, retábulos e altar-mor tendo como figuras centrais São Bento, São Gregório Magno e Santa Escolástica.",
+      "acervo": null,
+      "curiosidades": "O retábulo foi desmontado e restaurado pela Fundação Joaquim Nabuco em 2001 e exibido no Museu Guggenheim, em Nova York, em 2002. No restauro entregue em 2026, pinturas do teto que estavam cobertas por três camadas de tinta havia cerca de 140 anos voltaram a ser visíveis.",
+      "endereco": "Rua de São Bento, s/n, Varadouro, Olinda (PE), CEP 53020-080",
+      "bairro": "Varadouro",
+      "telefone": "(81) 3316-3288",
+      "site": null,
+      "latitude": -8.0197,
+      "longitude": -34.8522,
+      "acessibilidade": null,
+      "valor_entrada": null,
+      "orientacoes": "A basílica reabriu em 30/06/2026 após restauro de cerca de R$ 16,4 milhões. A sacristia, a Capela do Santíssimo e outra capela com peças do século XVI ainda serão entregues, com prazo até meados de 2027; algumas áreas podem estar fechadas.",
+      "atualizado_em": "2026-11-07",
+      "interesses": ["historia", "arquitetura", "religiao"],
+      "horarios": {
+        "seg": [["09:00", "11:45"], ["14:00", "17:00"]],
+        "ter": [["09:00", "11:45"], ["14:00", "17:00"]],
+        "qua": [["09:00", "11:45"], ["14:00", "17:00"]],
+        "qui": [["09:00", "11:45"], ["14:00", "17:00"]],
+        "sex": [["09:00", "11:45"], ["14:00", "17:00"]],
+        "sab": [["09:00", "11:45"], ["14:00", "17:00"]],
+        "dom": [["09:00", "11:45"], ["14:00", "17:00"]]
+      },
+      "horarios_observacao": "Horários informados pelo responsável pelo projeto; não localizados em fonte oficial. A basílica reabriu após restauro em 30/06/2026.",
+      "fontes": [
+        {
+          "titulo": "Diário de Pernambuco: Mosteiro de São Bento de Olinda, um patrimônio que atravessa séculos de fé",
+          "url": "https://www.diariodepernambuco.com.br/vida-urbana/2025/09/11696808-mosteiro-de-sao-bento-de-olinda-um-patrimonio-que-atravessa-seculos-de-fe.html",
+          "tipo": "imprensa",
+          "consultado_em": "2026-11-07"
+        },
+        {
+          "titulo": "Folha de PE: Pernambuco entrega o restauro de três patrimônios culturais em Olinda",
+          "url": "https://www.folhape.com.br/noticias/pernambuco-restauro-de-tres-patrimonios-culturais-em-olinda/497449/",
+          "tipo": "imprensa",
+          "consultado_em": "2026-11-07"
+        },
+        {
+          "titulo": "Google Maps: coordenadas, endereço e telefone (informados pelo responsável pelo projeto)",
+          "url": null,
+          "tipo": "google_maps",
+          "consultado_em": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "slug": "convento-sao-francisco",
+      "nome": "Convento de São Francisco de Olinda",
+      "categoria": "convento",
+      "resumo": "Primeiro convento franciscano do Brasil, famoso pela azulejaria portuguesa.",
+      "historia": "Datado de 1585, é considerado o primeiro convento franciscano do Brasil. Faz parte de um conjunto que inclui a Igreja de Nossa Senhora das Neves, a Capela de Santana e a Capela de São Roque, esta construída em 1711.",
+      "periodo_construcao": "1585",
+      "importancia": "Primeiro convento franciscano do Brasil.",
+      "arquitetura": "Conjunto com azulejaria portuguesa dos séculos XVII e XVIII, descrita como o maior acervo do Nordeste, em painéis azuis e brancos. A sacristia tem paredes e teto revestidos de azulejos e pinturas.",
+      "acervo": "Painéis com cenas da vida de São Francisco de Assis, de um trabalho de 1737 atribuído a Bartolomeu Antunes de Jesus; arcaz em jacarandá da primeira fase do barroco.",
+      "curiosidades": null,
+      "endereco": "Rua de São Francisco, 280, Carmo, Olinda (PE), CEP 53120-070",
+      "bairro": "Carmo",
+      "telefone": "(81) 3429-0517",
+      "site": null,
+      "latitude": -8.013889,
+      "longitude": -34.847222,
+      "acessibilidade": null,
+      "valor_entrada": "Valor simbólico; cerca de R$ 5 no fim de 2025 (pagamento via Pix, conforme relato de visitante).",
+      "orientacoes": "Visita autoguiada, com placas explicativas, de cerca de 30 minutos. Segundo a fonte, o convento fecha no horário do almoço e pode fechar aos domingos.",
+      "atualizado_em": "2026-11-07",
+      "interesses": ["historia", "arquitetura", "religiao", "arte"],
+      "horarios": {
+        "seg": [["09:00", "12:00"], ["14:00", "17:00"]],
+        "ter": [["09:00", "12:00"], ["14:00", "17:00"]],
+        "qua": [["09:00", "12:00"], ["14:00", "17:00"]],
+        "qui": [["09:00", "12:00"], ["14:00", "17:00"]],
+        "sex": [["09:00", "12:00"], ["14:00", "17:00"]],
+        "sab": [["09:00", "12:00"]],
+        "dom": [["09:30", "12:00"]]
+      },
+      "horarios_observacao": "Horários informados pelo responsável pelo projeto; a fonte consultada diz que o convento pode fechar aos domingos.",
+      "fontes": [
+        {
+          "titulo": "Melhores Destinos: Convento de São Francisco",
+          "url": "https://guia.melhoresdestinos.com.br/convento-de-sao-francisco.html",
+          "tipo": "guia",
+          "consultado_em": "2026-11-07"
+        },
+        {
+          "titulo": "Google Maps: endereço e telefone; coordenadas aproximadas, valor arredondado (informados pelo responsável pelo projeto)",
+          "url": null,
+          "tipo": "google_maps",
+          "consultado_em": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "slug": "catedral-da-se",
+      "nome": "Catedral da Sé de Olinda",
+      "categoria": "catedral",
+      "resumo": "Catedral no Alto da Sé, com vista para o mar e para a Igreja do Carmo.",
+      "historia": "Fundada em 1540 pelos portugueses, começou como uma simples capela de taipa. Em 1584 foi substituída por um templo maior, a Matriz de São Salvador. Foi ampliada e alterada várias vezes e restaurada entre 1974 e 1976.",
+      "periodo_construcao": "Capela de taipa em 1540; templo maior em 1584",
+      "importancia": null,
+      "arquitetura": "O restauro buscou recuperar o caráter renascentista-maneirista do edifício original. Ao longo do tempo, a arquitetura também passou pelo barroco, pelo neogótico (1911–1938) e pelo neobarroco (1939–1974).",
+      "acervo": "No pavimento superior, imagens sacras, objetos litúrgicos, azulejos e paramentos usados por um bispo do século XIX. O presbitério tem trono episcopal, cadeiras de jacarandá e túmulos de bispos e de um arcebispo.",
+      "curiosidades": "As janelas do andar superior e o pátio interno enquadram vistas da Igreja do Carmo e do mar.",
+      "endereco": "Rua Bispo Coutinho, 1541, Alto da Sé, Carmo, Olinda (PE), CEP 53120-100",
+      "bairro": "Carmo",
+      "telefone": "(81) 99671-4929 (celular, provavelmente WhatsApp; não confirmado como contato oficial)",
+      "site": null,
+      "latitude": -8.013899,
+      "longitude": -34.849136,
+      "acessibilidade": null,
+      "valor_entrada": "Valor simbólico, destinado à manutenção; cerca de R$ 6 no fim de 2025, pago no balcão da entrada.",
+      "orientacoes": "Visita leva cerca de 30 minutos. Há missas aos domingos. Há estacionamento pago a poucos metros, na Rua Bispo Coutinho.",
+      "atualizado_em": "2026-11-07",
+      "interesses": ["historia", "arquitetura", "religiao"],
+      "horarios": {
+        "seg": [["09:00", "17:00"]],
+        "ter": [["09:00", "17:00"]],
+        "qua": [["09:00", "17:00"]],
+        "qui": [["09:00", "17:00"]],
+        "sex": [["09:00", "17:00"]],
+        "sab": [["09:00", "17:00"]],
+        "dom": [["10:30", "17:00"]]
+      },
+      "horarios_observacao": "Horários informados pelo responsável pelo projeto; a fonte consultada diz apenas que a catedral costuma fechar às 17h.",
+      "fontes": [
+        {
+          "titulo": "Melhores Destinos: Catedral da Sé de Olinda",
+          "url": "https://guia.melhoresdestinos.com.br/catedral-da-se-de-olinda.html",
+          "tipo": "guia",
+          "consultado_em": "2026-11-07"
+        },
+        {
+          "titulo": "Google Maps: coordenadas, endereço e telefone (informados pelo responsável pelo projeto)",
+          "url": null,
+          "tipo": "google_maps",
+          "consultado_em": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "slug": "mac-pe",
+      "nome": "Museu de Arte Contemporânea de Pernambuco (MAC-PE)",
+      "categoria": "museu",
+      "resumo": "Museu de arte reaberto em 30/06/2026 após cerca de dez anos fechado.",
+      "historia": "Esteve fechado por cerca de dez anos por problemas estruturais e de segurança. Passou por requalificação, com investimento de R$ 4 milhões, que incluiu restauração estrutural, climatização, modernização elétrica e instalação de elevador. Foi reaberto em 30/06/2026.",
+      "periodo_construcao": null,
+      "importancia": null,
+      "arquitetura": "Funciona em uma das edificações mais emblemáticas do Sítio Histórico de Olinda.",
+      "acervo": "Acervo com mais de 4 mil obras. A reabertura veio acompanhada de uma exposição de longa duração em comemoração aos 60 anos do museu.",
+      "curiosidades": null,
+      "endereco": "Rua Treze de Maio, 149, Carmo, Olinda (PE), CEP 53020-170",
+      "bairro": "Carmo",
+      "telefone": null,
+      "site": null,
+      "latitude": -8.0162,
+      "longitude": -34.85346,
+      "acessibilidade": "Possui elevador, instalado na requalificação.",
+      "valor_entrada": null,
+      "orientacoes": "Horários e regras de visitação após a reabertura não foram localizados em fonte oficial.",
+      "atualizado_em": "2026-11-07",
+      "interesses": ["arte", "museus"],
+      "horarios": {
+        "seg": [],
+        "ter": [["09:00", "17:00"]],
+        "qua": [["09:00", "17:00"]],
+        "qui": [["09:00", "17:00"]],
+        "sex": [["09:00", "17:00"]],
+        "sab": [["14:00", "17:00"]],
+        "dom": [["10:00", "13:00"]]
+      },
+      "horarios_observacao": "Horários informados pelo responsável pelo projeto; não localizados em fonte oficial. O museu reabriu em 30/06/2026.",
+      "fontes": [
+        {
+          "titulo": "Diário de Pernambuco: Governo de PE reabre MAC, Igreja de São Pedro e Mosteiro de São Bento após reformas",
+          "url": "https://www.diariodepernambuco.com.br/viver/2026/06/11717776-governo-de-pe-reabre-mac-igreja-de-sao-pedro-e-mosteiro-de-sao-bento-apos-reformas-veja-imagens.html",
+          "tipo": "imprensa",
+          "consultado_em": "2026-11-07"
+        },
+        {
+          "titulo": "Folha de PE: Pernambuco entrega o restauro de três patrimônios culturais em Olinda",
+          "url": "https://www.folhape.com.br/noticias/pernambuco-restauro-de-tres-patrimonios-culturais-em-olinda/497449/",
+          "tipo": "imprensa",
+          "consultado_em": "2026-11-07"
+        },
+        {
+          "titulo": "Google Maps: coordenadas e endereço (informados pelo responsável pelo projeto)",
+          "url": null,
+          "tipo": "google_maps",
+          "consultado_em": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "slug": "museu-do-mamulengo",
+      "nome": "Museu do Mamulengo – Espaço Tiridá",
+      "categoria": "museu",
+      "resumo": "Museu dedicado ao mamulengo, o teatro de bonecos popular do Nordeste.",
+      "historia": "O Espaço Tiridá funcionou primeiro na Rua do Amparo e foi reaberto ao público em 15/05/2017 em novo endereço, na Rua de São Bento, conforme a Prefeitura de Olinda.",
+      "periodo_construcao": null,
+      "importancia": null,
+      "arquitetura": null,
+      "acervo": null,
+      "curiosidades": null,
+      "endereco": "Avenida Dr. Joaquim Nabuco, s/n, Varadouro, Olinda (PE), CEP 53010-240",
+      "bairro": "Varadouro",
+      "telefone": "(81) 3493-2753",
+      "site": null,
+      "latitude": -8.01632,
+      "longitude": -34.8524,
+      "acessibilidade": null,
+      "valor_entrada": null,
+      "orientacoes": "Endereço a confirmar: o Google Maps indica a Av. Dr. Joaquim Nabuco, s/n, Varadouro, mas a Prefeitura de Olinda informava em 2017 a Rua de São Bento, 344, Ribeira.",
+      "atualizado_em": "2026-11-07",
+      "interesses": ["cultura_popular", "museus"],
+      "horarios": {
+        "seg": [],
+        "ter": [["09:00", "17:00"]],
+        "qua": [["09:00", "17:00"]],
+        "qui": [["09:00", "17:00"]],
+        "sex": [["09:00", "17:00"]],
+        "sab": [],
+        "dom": []
+      },
+      "horarios_observacao": "Horários informados pelo responsável pelo projeto; nenhuma fonte recente localizada.",
+      "fontes": [
+        {
+          "titulo": "Prefeitura de Olinda: Museu do Mamulengo reabre as portas para a população (2017)",
+          "url": "https://olinda.pe.gov.br/museu-do-mamulengo-reabre-as-portas-para-populacao/",
+          "tipo": "oficial",
+          "consultado_em": "2026-11-07"
+        },
+        {
+          "titulo": "Google Maps: coordenadas, endereço e telefone (informados pelo responsável pelo projeto)",
+          "url": null,
+          "tipo": "google_maps",
+          "consultado_em": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "slug": "museu-regional-de-olinda",
+      "nome": "Museu Regional de Olinda",
+      "categoria": "museu",
+      "resumo": "Museu instalado em uma casa de estilo clássico que já foi ocupada pelo clero local.",
+      "historia": null,
+      "periodo_construcao": null,
+      "importancia": null,
+      "arquitetura": "Casa de estilo clássico que já foi ocupada pelo clero local.",
+      "acervo": "Pequeno acervo de móveis e porcelanas do período colonial, com textos explicativos em português e inglês.",
+      "curiosidades": null,
+      "endereco": "Rua do Amparo, 128, Amparo, Olinda (PE), CEP 53020-190",
+      "bairro": "Amparo",
+      "telefone": "(81) 3184-3159",
+      "site": null,
+      "latitude": -8.013351,
+      "longitude": -34.853041,
+      "acessibilidade": null,
+      "valor_entrada": null,
+      "orientacoes": "Uma fonte agregadora sugere que pode ser necessário reservar horário; não confirmado.",
+      "atualizado_em": "2026-11-07",
+      "interesses": ["museus"],
+      "horarios": {
+        "seg": [],
+        "ter": [["10:00", "12:00"], ["14:00", "16:00"]],
+        "qua": [["10:00", "12:00"], ["14:00", "16:00"]],
+        "qui": [["10:00", "12:00"], ["14:00", "16:00"]],
+        "sex": [["10:00", "12:00"], ["14:00", "16:00"]],
+        "sab": [["14:00", "16:00"]],
+        "dom": [["14:00", "16:00"]]
+      },
+      "horarios_observacao": "Horários informados pelo responsável pelo projeto; um site agregador mostra os mesmos horários, mas não é fonte oficial.",
+      "fontes": [
+        {
+          "titulo": "Lonely Planet: Museu Regional de Olinda",
+          "url": "https://www.lonelyplanet.com/points-of-interest/museu-regional-de-olinda/1599508",
+          "tipo": "guia",
+          "consultado_em": "2026-11-07"
+        },
+        {
+          "titulo": "WhichMuseum: horários do Museu Regional de Olinda",
+          "url": "https://whichmuseum.com/museum/museu-regional-de-olinda-23601/opening-hours",
+          "tipo": "agregador",
+          "consultado_em": "2026-11-07"
+        },
+        {
+          "titulo": "Google Maps: coordenadas, endereço e telefone (informados pelo responsável pelo projeto)",
+          "url": null,
+          "tipo": "google_maps",
+          "consultado_em": "2026-11-07"
+        }
+      ]
+    },
+    {
+      "slug": "museu-de-arte-sacra",
+      "nome": "Museu de Arte Sacra de Pernambuco (MASPE)",
+      "categoria": "museu",
+      "resumo": "Museu de arte sacra instalado em um casarão histórico do Alto da Sé.",
+      "historia": "Inaugurado em 11/04/1977, foi criado pelo monge beneditino Dom Hidelbrando. Funciona em um casarão de 1537, que foi a antiga Casa da Câmara da Vila de Olinda. Em 1676, o prédio passou a servir como Palácio Episcopal para Dom Estevão Brioso de Figueiredo, o primeiro bispo.",
+      "periodo_construcao": "Casarão de 1537; museu inaugurado em 1977",
+      "importancia": null,
+      "arquitetura": "Casarão histórico, antiga Casa da Câmara e Palácio Episcopal.",
+      "acervo": "Mais de 4 mil peças de arte sacra e uma sala de arte popular, com peças de sincretismo religioso vindas da Fenearte, algumas premiadas.",
+      "curiosidades": null,
+      "endereco": "Rua Bispo Coutinho, 726, Alto da Sé, Carmo, Olinda (PE), CEP 53120-130",
+      "bairro": "Carmo",
+      "telefone": "(81) 3184-3154 / (81) 3184-3155",
+      "site": null,
+      "latitude": -8.01338,
+      "longitude": -34.8503,
+      "acessibilidade": null,
+      "valor_entrada": "R$ 10 (inteira) e R$ 5 (meia-entrada), segundo matéria de 2023.",
+      "orientacoes": null,
+      "atualizado_em": "2026-11-07",
+      "interesses": ["arte", "religiao", "museus"],
+      "horarios": {
+        "seg": [],
+        "ter": [["10:00", "17:00"]],
+        "qua": [["10:00", "17:00"]],
+        "qui": [["10:00", "17:00"]],
+        "sex": [["10:00", "17:00"]],
+        "sab": [["14:00", "16:45"]],
+        "dom": [["14:00", "17:00"]]
+      },
+      "horarios_observacao": "Horários informados pelo responsável pelo projeto. Uma matéria de 2023 (Folha de PE) indicava funcionamento de terça a domingo, das 13h às 17h. Divergência não resolvida; confirmar por telefone.",
+      "fontes": [
+        {
+          "titulo": "Folha de PE: Museu de Arte Sacra de Pernambuco celebra 46 anos (2023)",
+          "url": "https://www.folhape.com.br/cultura/museu-de-arte-sacra-de-pernambuco-celebra-46-anos/265722/",
+          "tipo": "imprensa",
+          "consultado_em": "2026-11-07"
+        },
+        {
+          "titulo": "Google Maps: coordenadas, endereço e telefone (informados pelo responsável pelo projeto)",
+          "url": null,
+          "tipo": "google_maps",
+          "consultado_em": "2026-11-07"
+        }
+      ]
+    }
+  ]
+}
