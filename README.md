@@ -1,95 +1,202 @@
-# OlindArt
+# OlindArt 🎨
 
-Plataforma educativa dedicada à valorização dos museus, arte e patrimônio histórico de **Olinda (PE)**, combinando o site interativo **OlindArt** e o guia virtual **Olinda Cultural**.
+Plataforma educativa dedicada à valorização dos museus, da arte e do patrimônio histórico de **Olinda (PE)**. O projeto combina um site interativo com o guia virtual **Olinda Cultural**, proporcionando uma experiência de descoberta e acesso à cultura olindense.
 
----
+## 📌 Sobre o projeto
 
-## Estrutura de pastas
+O **OlindArt** tem como objetivo aproximar o público dos espaços culturais de Olinda, reunindo informações sobre museus, acervos, obras e patrimônio histórico em uma plataforma digital.
+
+O projeto é composto por duas partes principais:
+
+- **OlindArt:** site interativo com informações sobre os museus e espaços culturais.
+- **Olinda Cultural:** guia virtual integrado ao site, que responde às dúvidas dos visitantes sobre os espaços culturais.
+
+## ✨ Funcionalidades
+
+### Site OlindArt
+- Galeria 3D interativa.
+- Fichas informativas dos museus.
+- Visualização de obras e acervos.
+- Fotografias de Olinda e dos espaços culturais.
+- Formulário de contato.
+- Interface desenvolvida com HTML, CSS, JavaScript e Bootstrap 5.
+
+### Guia Virtual Olinda Cultural
+- Chatbot integrado ao site por meio de um widget.
+- Interface independente, carregada em um iframe.
+- Comunicação com o backend por meio da API.
+- Integração com Google Gemini para respostas com inteligência artificial.
+- Motor de respostas baseado em regras como alternativa quando a IA não está disponível.
+
+## 🛠️ Tecnologias utilizadas
+
+| Área | Tecnologias |
+|---|---|
+| Frontend | HTML5, CSS3 e JavaScript |
+| Framework CSS | Bootstrap 5 |
+| Backend | Python e FastAPI |
+| Banco de dados | SQLite |
+| Inteligência artificial | Google Gemini |
+| Testes | Pytest |
+
+## 📁 Estrutura do projeto
 
 ```text
 OlindArt/
 │
 ├── frontend/
-│   ├── site/                   # Interface principal do site OlindArt
-│   │   ├── index.html          # Página principal (com Bootstrap 5)
-│   │   ├── css/                # Estilos do site e botão do guia virtual
-│   │   ├── js/                 # Galeria 3D, fichas, dados dos museus e integração do chat
-│   │   └── assets/images/      # Fotografias de Olinda e dos acervos dos museus
+│   ├── site/
+│   │   ├── index.html
+│   │   ├── css/
+│   │   ├── js/
+│   │   └── assets/images/
 │   │
-│   └── chatbot/                # Interface visual do widget do chatbot
-│       ├── index.html          # Janela do chat exibida no iframe
-│       ├── chatbot-loader.js   # Script incorporável em sites externos
-│       ├── css/                # Estilos do widget de chat
-│       └── js/                 # Lógica de interface do chat (/api/chat)
+│   └── chatbot/
+│       ├── index.html
+│       ├── chatbot-loader.js
+│       ├── css/
+│       └── js/
 │
 ├── backend/
-│   └── chatbot/                # API e processamento do chatbot (Python / FastAPI)
-│       ├── app/                # Aplicação FastAPI, banco SQLite e regras de segurança
-│       │   ├── routers/        # Rotas da API (/api/chat, /api/places)
-│       │   └── services/       # Integração com Gemini, motor de regras e consultas
-│       ├── data/               # Base de conhecimento (places.json, aliases.json) e SQLite (olinda.db)
-│       ├── scripts/            # Scripts para carga e validação dos dados
-│       ├── tests/              # Suíte de testes automatizados (pytest)
-│       ├── requirements.txt    # Dependências Python
-│       ├── .env.example        # Modelo de variáveis de ambiente
-│       └── README.md           # Instruções específicas do backend
+│   └── chatbot/
+│       ├── app/
+│       │   ├── routers/
+│       │   └── services/
+│       ├── data/
+│       ├── scripts/
+│       ├── tests/
+│       ├── requirements.txt
+│       ├── .env.example
+│       └── README.md
 │
-├── docs/                       # Guias de uso, notas técnicas e página de teste do widget
-├── README.md                   # Documentação principal do projeto
+├── docs/
+├── README.md
 └── .gitignore
 ```
 
----
+### Responsabilidade dos diretórios
 
-## Responsabilidade de cada diretório
+- **`frontend/site/`**: contém a interface principal do OlindArt, incluindo páginas, estilos, scripts, galeria 3D, fichas dos museus e integração com o guia virtual.
+- **`frontend/chatbot/`**: contém a interface visual do Olinda Cultural, o widget incorporável e os arquivos responsáveis pela comunicação com a API.
+- **`backend/chatbot/`**: contém a aplicação FastAPI, as rotas da API, os serviços de processamento das perguntas, a integração com Gemini, o banco SQLite e os testes automatizados.
+- **`docs/`**: reúne documentos de apoio, instruções de uso e a página de demonstração do widget.
 
-- **`frontend/site/`**: Interface web principal do OlindArt (HTML5, CSS3, Bootstrap 5, JavaScript puro e imagens). Responsável pela galeria 3D interativa, fichas dos museus, visualização de obras, formulário de contato e botão de acesso ao Guia Virtual.
-- **`frontend/chatbot/`**: Interface visual do widget **Olinda Cultural** (carregada dentro de um `<iframe>` pelo site ou via `chatbot-loader.js`). Comunica-se com o backend por meio da rota `/api/chat`.
-- **`backend/chatbot/`**: Servidor Python com **FastAPI**, responsável pelo processamento de perguntas, integração com a API do **Google Gemini**, motor de respostas por regras (fallback), gerenciamento do banco **SQLite** (`data/olinda.db`), limitação de taxa e testes automatizados.
-- **`docs/`**: Documentação de apoio (`COMECE-AQUI.txt`, `SITE-LEIA-ME.md`, `IMAGENS-LEIA-ME.txt`) e página de demonstração (`site-teste.html`).
+## 🚀 Como executar o projeto localmente
 
----
+### Pré-requisitos
 
-## Como executar o projeto
+Antes de começar, certifique-se de ter instalado:
 
-### 1. Backend do Chatbot (`backend/chatbot/`)
+- [Python](https://www.python.org/downloads/)
+- [Visual Studio Code](https://code.visualstudio.com/)
+- Navegador web.
 
-No terminal (Windows PowerShell):
+### 1. Executando o backend
+
+Abra o terminal na raiz do projeto e acesse a pasta do backend:
 
 ```powershell
 cd backend/chatbot
+```
+
+Crie um ambiente virtual:
+
+```powershell
 python -m venv .venv
+```
+
+Ative o ambiente virtual:
+
+```powershell
 .venv\Scripts\Activate.ps1
+```
+
+Instale as dependências:
+
+```powershell
 pip install -r requirements.txt
 ```
 
-*(Opcional)* Para habilitar respostas com IA do Google Gemini, copie `.env.example` para `.env` dentro de `backend/chatbot/` e defina `GEMINI_API_KEY`. Sem a chave, o chatbot utiliza automaticamente o motor de regras local.
+#### Configuração da inteligência artificial (opcional)
 
-Inicie o servidor:
+Para habilitar as respostas com inteligência artificial do Google Gemini:
+
+1. Copie o arquivo `.env.example`.
+2. Renomeie a cópia para `.env`.
+3. Configure a variável `GEMINI_API_KEY` com sua chave de API.
+
+Sem a chave, o chatbot utiliza automaticamente o motor de respostas baseado em regras locais.
+
+#### Iniciando o servidor
+
+Com o ambiente virtual ativado, execute:
 
 ```powershell
-uvicorn app.main:app --reload
+python -m uvicorn app.main:app --reload
 ```
 
-- API e verificação de saúde: `http://127.0.0.1:8000/api/health`
-- Widget do chatbot isolado: `http://127.0.0.1:8000/widget/`
+O backend estará disponível em:
 
-### 2. Frontend do Site (`frontend/site/`)
+- **API e verificação de saúde:** http://127.0.0.1:8000/api/health
+- **Widget do chatbot:** http://127.0.0.1:8000/widget/
 
-Em outro terminal, a partir da raiz do projeto:
+Mantenha o terminal aberto enquanto estiver utilizando o chatbot.
+
+### 2. Executando o frontend
+
+Abra um segundo terminal na raiz do projeto e acesse:
 
 ```powershell
 cd frontend/site
+```
+
+Inicie um servidor local:
+
+```powershell
 python -m http.server 5500
 ```
 
-Acesse `http://127.0.0.1:5500/` no navegador (ou utilize a extensão **Live Server** do VS Code apontando para `frontend/site/index.html`).
+Acesse o site pelo navegador:
 
-### 3. Testes e validação do banco (`backend/chatbot/`)
+http://127.0.0.1:5500/
 
-Com o ambiente virtual ativo em `backend/chatbot/`:
+Também é possível utilizar a extensão **Live Server** do Visual Studio Code, apontando para o arquivo `frontend/site/index.html`.
+
+### 3. Testes e validação
+
+Para validar os dados e executar os testes automatizados, acesse a pasta do backend:
+
+```powershell
+cd backend/chatbot
+```
+
+Com o ambiente virtual ativado, execute a validação dos dados:
 
 ```powershell
 python -m scripts.check_data
+```
+
+Em seguida, execute os testes:
+
+```powershell
 pytest
 ```
+
+## 📚 Documentação adicional
+
+O projeto possui materiais complementares na pasta `docs/`, incluindo:
+
+- `COMECE-AQUI.txt`: orientações iniciais.
+- `SITE-LEIA-ME.md`: informações sobre o site.
+- `IMAGENS-LEIA-ME.txt`: orientações sobre as imagens.
+- `site-teste.html`: página de demonstração do widget.
+
+O backend também possui um README próprio com instruções específicas de configuração e execução.
+
+## 🎯 Objetivo
+
+O OlindArt busca utilizar a tecnologia como ferramenta de valorização cultural, facilitando o acesso às informações sobre os museus, a arte e o patrimônio histórico de Olinda.
+
+---
+
+**OlindArt — Tecnologia, arte e cultura conectadas à história de Olinda.**
