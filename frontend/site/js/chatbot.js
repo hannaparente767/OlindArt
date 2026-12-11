@@ -1,6 +1,3 @@
-/* OlindArt — Guia virtual (chatbot).
-   Arquivo NOVO: não altera script.js nem data.js.
-   O endereço do chatbot é definido no index.html, no atributo data-chatbot-url da tag <script>. */
 (() => {
   'use strict';
 
