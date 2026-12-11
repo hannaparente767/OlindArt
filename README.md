@@ -2,6 +2,10 @@
 
 Plataforma educativa dedicada à valorização dos museus, da arte e do patrimônio histórico de **Olinda (PE)**. O projeto combina um site interativo com o guia virtual **Olinda Cultural**, proporcionando uma experiência de descoberta e acesso à cultura olindense.
 
+## 🌐 Acesse o projeto
+
+[OlindArt — Acesse o site](https://hannaparente767.github.io/OlindArt/)
+
 ## 📌 Sobre o projeto
 
 O **OlindArt** tem como objetivo aproximar o público dos espaços culturais de Olinda, reunindo informações sobre museus, acervos, obras e patrimônio histórico em uma plataforma digital.
